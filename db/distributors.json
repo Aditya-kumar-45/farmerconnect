@@ -1,0 +1,66 @@
+[
+  {
+    "id": "distributor_1754300971043_fa0xpbf3x",
+    "businessName": "ABC ",
+    "ownerName": "kundan dis",
+    "businessType": "Wholesale Distributor",
+    "state": "Maharashtra",
+    "district": "pune",
+    "phone": "3245234553",
+    "email": "skumar@gmail.com",
+    "whatsapp": "",
+    "address": "NDA ",
+    "cropsInterested": [
+      "rice",
+      "cotton"
+    ],
+    "minOrderQuantity": "",
+    "experience": "",
+    "certifications": [],
+    "description": "",
+    "registrationDate": "2025-08-04T09:49:31.043Z",
+    "verified": true
+  },
+  {
+    "id": "distributor_1754360231741_078o4bdsu",
+    "businessName": "hi",
+    "ownerName": "",
+    "businessType": "Export Company",
+    "state": "",
+    "district": "",
+    "phone": "",
+    "email": "",
+    "whatsapp": "",
+    "address": "",
+    "cropsInterested": [],
+    "minOrderQuantity": "",
+    "experience": "",
+    "certifications": [],
+    "description": "",
+    "registrationDate": "2025-08-05T02:17:11.741Z",
+    "verified": true
+  },
+  {
+    "id": "distributor_1754372240398_m1z7x2hvx",
+    "businessName": "ABC Gro",
+    "ownerName": "kundan",
+    "businessType": "Wholesale Distributor",
+    "state": "Maharashtra",
+    "district": "pune",
+    "phone": "9905884943",
+    "email": "aditya@gmail.com",
+    "whatsapp": "",
+    "address": "NDA ",
+    "cropsInterested": [
+      "rice",
+      "wheat",
+      "fruits"
+    ],
+    "minOrderQuantity": "",
+    "experience": "",
+    "certifications": [],
+    "description": "",
+    "registrationDate": "2025-08-05T05:37:20.399Z",
+    "verified": true
+  }
+]
